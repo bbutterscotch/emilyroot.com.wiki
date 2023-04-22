@@ -11,6 +11,8 @@ This project is for the development of my personal website. This is the site tha
   - Career Information
   - Skills
   - Education
+  - 2D Art Portfolio
+  - 3D Art Portfolio
 
 # Non-Functional Requirements
 - The system will have a coherent color scheme
