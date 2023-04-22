@@ -18,6 +18,10 @@ This project is for the development of my personal website. This is the site tha
 - The system will have a coherent color scheme
 
 # Constraints
-- C1. The frontend will use bootstrap and react
 - C2. The site must be easily navigable
 - C3. No personal information will be shown
+
+# Included Packages
+- Bootstrap
+- React.js
+- Three.js
